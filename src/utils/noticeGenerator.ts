@@ -163,7 +163,7 @@ export function buildCommonNotice(brandName: string, classLabel: string): Genera
     { text: ' for the brand name ' },
     { text: `"${brandName}"`, highlight: 'brand' },
     {
-      text: ', declared to be a common name and true and correct to the best of our knowledge, we are required to submit logo evidence to clear the TM-C verification for the same. A preliminary similarity and risk assessment has been requested to identify any identical or deceptively similar trademarks already applied for or registered under the said class. If any conflicting or prior applications or registrations are found, the same may affect the registrability and acceptance of the proposed mark.',
+      text: ', declared to be a common name and true and correct to the best of our knowledge, we are required to submit logo evidence to clear the TM-C verification for the same. For this purpose, the required nominal government fee needs to be submitted through the registered Attorney Code as per the prescribed procedure. A preliminary similarity and risk assessment has been requested to identify any identical or deceptively similar trademarks already applied for or registered under the said class. If any conflicting or prior applications or registrations are found, the same may affect the registrability and acceptance of the proposed mark.',
     },
   ];
   const plainText = segments.map((s) => s.text).join('');
