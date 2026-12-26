@@ -1,0 +1,6 @@
+{
+  "name": "MarkNotice",
+  "description": "Generate spelling-corrected Unique and Common trademark TM-C verification notices with 1-tap copy from just a brand name and class.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
